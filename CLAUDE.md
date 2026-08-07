@@ -247,7 +247,7 @@ Both shows are maximally serialized here — Angel S4 is one continuous Beast/An
 9. **The costs the reader will feel** — e.g. "you hand Oz the Gem in 4x03 and don't see him deliver it for four episodes." Be honest about what minimizing switches gives up.
 10. **Sources.**
 
-Deliver it as a self-contained HTML page — this is a reference someone consults while watching, so it wants to be openable and skimmable, not buried in chat. Colour-code the two shows consistently, mark the block boundaries prominently, and annotate the episodes that carry dependencies. Include the `<= links out` / `links in =>` markers so the reader can see the seams coming.
+Deliver it as a Markdown file in the repository root, named `buffy-sN-angel-sM.md`, following the structure of the existing guides (see `buffy-s4-angel-s1.md`): stats table up top, block-size summary line, one table per block with a `#` running-count column, and **links out →** / **→ links in.** markers in the crossover-notes column so the reader can see the seams coming. Add the new guide to the season list in `README.md`. This is a reference someone consults while watching, so it wants to be skimmable, not buried in chat.
 
 ---
 
@@ -432,6 +432,6 @@ Sequence, roughly:
 5. Run the solver. Check broadcast validity, get the minimum, enumerate optima, tie-break.
 6. Price the marginal switch.
 7. Attribute every switch to a named dependency. If you can't, go back to step 4.
-8. Write the report. Deliver as HTML.
+8. Write the report. Deliver as a Markdown file matching the existing guides, and link it from `README.md`.
 
 Don't ask clarifying questions before starting the research — start it, and raise anything genuinely ambiguous alongside your first findings.
