@@ -1,5 +1,86 @@
 # Buffy S5 × Angel S2 — minimum-switch watch order
 
+## Spoiler free
+
+Block sizes, in order (B = Buffy, A = Angel):
+**B 13 · A 11 · B 1 · A 7 · B 8 · A 4**
+
+### Buffy S5, ep 1–13 (13 episodes)
+
+| # | Episode |
+|---:|---|
+| 1 | Buffy 5x01 — Buffy vs. Dracula |
+| 2 | Buffy 5x02 — Real Me |
+| 3 | Buffy 5x03 — The Replacement |
+| 4 | Buffy 5x04 — Out of My Mind |
+| 5 | Buffy 5x05 — No Place Like Home |
+| 6 | Buffy 5x06 — Family |
+| 7 | Buffy 5x07 — Fool for Love |
+| 8 | Buffy 5x08 — Shadow |
+| 9 | Buffy 5x09 — Listening to Fear |
+| 10 | Buffy 5x10 — Into the Woods |
+| 11 | Buffy 5x11 — Triangle |
+| 12 | Buffy 5x12 — Checkpoint |
+| 13 | Buffy 5x13 — Blood Ties |
+
+### Angel S2, ep 1–11 (11 episodes)
+
+| # | Episode |
+|---:|---|
+| 14 | Angel 2x01 — Judgment |
+| 15 | Angel 2x02 — Are You Now or Have You Ever Been? |
+| 16 | Angel 2x03 — First Impressions |
+| 17 | Angel 2x04 — Untouched |
+| 18 | Angel 2x05 — Dear Boy |
+| 19 | Angel 2x06 — Guise Will Be Guise |
+| 20 | Angel 2x07 — Darla |
+| 21 | Angel 2x08 — The Shroud of Rahmon |
+| 22 | Angel 2x09 — The Trial |
+| 23 | Angel 2x10 — Reunion |
+| 24 | Angel 2x11 — Redefinition |
+
+### Buffy S5, ep 14 (1 episode)
+
+| # | Episode |
+|---:|---|
+| 25 | Buffy 5x14 — Crush |
+
+### Angel S2, ep 12–18 (7 episodes)
+
+| # | Episode |
+|---:|---|
+| 26 | Angel 2x12 — Blood Money |
+| 27 | Angel 2x13 — Happy Anniversary |
+| 28 | Angel 2x14 — The Thin Dead Line |
+| 29 | Angel 2x15 — Reprise |
+| 30 | Angel 2x16 — Epiphany |
+| 31 | Angel 2x17 — Disharmony |
+| 32 | Angel 2x18 — Dead End |
+
+### Buffy S5, ep 15–22 (8 episodes)
+
+| # | Episode |
+|---:|---|
+| 33 | Buffy 5x15 — I Was Made to Love You |
+| 34 | Buffy 5x16 — The Body |
+| 35 | Buffy 5x17 — Forever |
+| 36 | Buffy 5x18 — Intervention |
+| 37 | Buffy 5x19 — Tough Love |
+| 38 | Buffy 5x20 — Spiral |
+| 39 | Buffy 5x21 — The Weight of the World |
+| 40 | Buffy 5x22 — The Gift |
+
+### Angel S2, ep 19–22 (4 episodes)
+
+| # | Episode |
+|---:|---|
+| 41 | Angel 2x19 — Belonging |
+| 42 | Angel 2x20 — Over the Rainbow |
+| 43 | Angel 2x21 — Through the Looking Glass |
+| 44 | Angel 2x22 — There's No Place Like Plrtz Glrb |
+
+## Rationale
+
 Provably the fewest possible show-changes that still satisfies every continuity dependency.
 Computed by dynamic programming over all valid interleavings; 56 orders tie at the optimum,
 this is the one that keeps Drusilla's news instant and the finale hand-off as tight as the
@@ -15,7 +96,7 @@ story physically allows.
 Block sizes, in order (B = Buffy, A = Angel):
 **B 13 · A 11 · B 1 · A 7 · B 8 · A 4**
 
-## The headline: broadcast order is *invalid* this season
+### The headline: broadcast order is *invalid* this season
 
 For S4 × S1, strict alternation broke nothing. Here it breaks **nine welded seams** — places
 where the next episode of the *same show* picks up mid-scene, zero gap, and broadcast wedges
@@ -32,9 +113,9 @@ TVmaze, every date a Tuesday): one drift point only, when Angel skipped 2001-01-
 skipped 2001-01-16, swapping a week off and realigning immediately. Relative order never
 changed, so "broadcast order" means strict alternation, B then A, 43 switches.
 
-## The order
+### The order
 
-### Buffy S5, ep 1–13 (13 episodes)
+#### Buffy S5, ep 1–13 (13 episodes)
 
 | # | Episode | Crossover notes |
 |---:|---|---|
@@ -52,7 +133,7 @@ changed, so "broadcast order" means strict alternation, B then A, 43 switches.
 | 12 | Buffy 5x12 — Checkpoint | |
 | 13 | Buffy 5x13 — Blood Ties | |
 
-### Angel S2, ep 1–11 (11 episodes)
+#### Angel S2, ep 1–11 (11 episodes)
 
 | # | Episode | Crossover notes |
 |---:|---|---|
@@ -68,13 +149,13 @@ changed, so "broadcast order" means strict alternation, B then A, 43 switches.
 | 23 | Angel 2x10 — Reunion | Darla rises before dawn; the massacre; "You're all fired." |
 | 24 | Angel 2x11 — Redefinition | **links out →** Angel torches Darla and Drusilla. Dru flees north carrying the scars and the news. |
 
-### Buffy S5, ep 14 (1 episode)
+#### Buffy S5, ep 14 (1 episode)
 
 | # | Episode | Crossover notes |
 |---:|---|---|
 | 25 | Buffy 5x14 — Crush | **→ links in / links out →** Dru arrives scarred: "didn't care for Angelus setting us on fire," and "Darla got mojoed back… you vamped her." She recruits Spike for the dark-Angel project *in the present tense* — so this sits before *Epiphany* ends it. Harmony dumps Spike and leaves town. |
 
-### Angel S2, ep 12–18 (7 episodes)
+#### Angel S2, ep 12–18 (7 episodes)
 
 | # | Episode | Crossover notes |
 |---:|---|---|
@@ -86,7 +167,7 @@ changed, so "broadcast order" means strict alternation, B then A, 43 switches.
 | 31 | Angel 2x17 — Disharmony | **→ links in.** Harmony lands at Cordelia's, "just got out of a smothering relationship." Willow, on the phone, is still breezy — so this precedes Tara's fate in *Tough Love*. |
 | 32 | Angel 2x18 — Dead End | |
 
-### Buffy S5, ep 15–22 (8 episodes)
+#### Buffy S5, ep 15–22 (8 episodes)
 
 | # | Episode | Crossover notes |
 |---:|---|---|
@@ -99,7 +180,7 @@ changed, so "broadcast order" means strict alternation, B then A, 43 switches.
 | 39 | Buffy 5x21 — The Weight of the World | |
 | 40 | Buffy 5x22 — The Gift | **links out →** Buffy dies at the end. Willow drives to LA. |
 
-### Angel S2, ep 19–22 (4 episodes)
+#### Angel S2, ep 19–22 (4 episodes)
 
 | # | Episode | Crossover notes |
 |---:|---|---|
@@ -108,7 +189,7 @@ changed, so "broadcast order" means strict alternation, B then A, 43 switches.
 | 43 | Angel 2x21 — Through the Looking Glass | Angel meets his reflection; the *Intervention* hair joke lands. |
 | 44 | Angel 2x22 — There's No Place Like Plrtz Glrb | **→ links in.** Final scene: Willow in the Hyperion lobby. "There's no place like— Willow? … It's Buffy." |
 
-## Why 5 and not fewer
+### Why 5 and not fewer
 
 **The hard floor is 2 switches, and it's absurd.** Only three cross-show precedence edges
 exist (Redefinition → Crush, Crush → Disharmony, The Gift → the finale's last scene), so
@@ -127,7 +208,7 @@ finale's last scene needs Buffy dead.
 after *Redefinition* — Dru walks out of the fire and into Spike's crypt with zero episodes
 between — and holds the finale hand-off at its floor.
 
-## The one thing no order fixes
+### The one thing no order fixes
 
 **"It's Buffy" cannot land the way it aired.** On broadcast night the WB ran the two finales
 back to back — Buffy died at 8pm and Willow stood in the Hyperion at 9pm, the tightest
