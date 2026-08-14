@@ -1,5 +1,81 @@
 # Buffy S6 × Angel S3 — minimum-switch watch order
 
+## Spoiler free
+
+Block sizes, in order (B = Buffy, A = Angel):
+**A 3 · B 3 · A 1 · B 19 · A 18**
+
+### Angel S3, ep 1–3 (3 episodes)
+
+| # | Episode |
+|---:|---|
+| 1 | Angel 3x01 — Heartthrob |
+| 2 | Angel 3x02 — That Vision Thing |
+| 3 | Angel 3x03 — That Old Gang of Mine |
+
+### Buffy S6, ep 1–3 (3 episodes)
+
+| # | Episode |
+|---:|---|
+| 4 | Buffy 6x01 — Bargaining, Part One |
+| 5 | Buffy 6x02 — Bargaining, Part Two |
+| 6 | Buffy 6x03 — After Life |
+
+### Angel S3, ep 4 (1 episode)
+
+| # | Episode |
+|---:|---|
+| 7 | Angel 3x04 — Carpe Noctem |
+
+### Buffy S6, ep 4–22 (19 episodes)
+
+| # | Episode |
+|---:|---|
+| 8 | Buffy 6x04 — Flooded |
+| 9 | Buffy 6x05 — Life Serial |
+| 10 | Buffy 6x06 — All the Way |
+| 11 | Buffy 6x07 — Once More, with Feeling |
+| 12 | Buffy 6x08 — Tabula Rasa |
+| 13 | Buffy 6x09 — Smashed |
+| 14 | Buffy 6x10 — Wrecked |
+| 15 | Buffy 6x11 — Gone |
+| 16 | Buffy 6x12 — Doublemeat Palace |
+| 17 | Buffy 6x13 — Dead Things |
+| 18 | Buffy 6x14 — Older and Far Away |
+| 19 | Buffy 6x15 — As You Were |
+| 20 | Buffy 6x16 — Hell's Bells |
+| 21 | Buffy 6x17 — Normal Again |
+| 22 | Buffy 6x18 — Entropy |
+| 23 | Buffy 6x19 — Seeing Red |
+| 24 | Buffy 6x20 — Villains |
+| 25 | Buffy 6x21 — Two to Go |
+| 26 | Buffy 6x22 — Grave |
+
+### Angel S3, ep 5–22 (18 episodes)
+
+| # | Episode |
+|---:|---|
+| 27 | Angel 3x05 — Fredless |
+| 28 | Angel 3x06 — Billy |
+| 29 | Angel 3x07 — Offspring |
+| 30 | Angel 3x08 — Quickening |
+| 31 | Angel 3x09 — Lullaby |
+| 32 | Angel 3x10 — Dad |
+| 33 | Angel 3x11 — Birthday |
+| 34 | Angel 3x12 — Provider |
+| 35 | Angel 3x13 — Waiting in the Wings |
+| 36 | Angel 3x14 — Couplet |
+| 37 | Angel 3x15 — Loyalty |
+| 38 | Angel 3x16 — Sleep Tight |
+| 39 | Angel 3x17 — Forgiving |
+| 40 | Angel 3x18 — Double or Nothing |
+| 41 | Angel 3x19 — The Price |
+| 42 | Angel 3x20 — A New World |
+| 43 | Angel 3x21 — Benediction |
+| 44 | Angel 3x22 — Tomorrow |
+
+## Rationale
+
 Provably the fewest possible show-changes that still satisfies every continuity dependency.
 Computed by dynamic programming over all valid interleavings; this is the easiest pairing in
 the franchise — Angel S3 ran an explicit no-crossover policy after Buffy moved to UPN, so the
@@ -15,7 +91,7 @@ two seasons touch at exactly one point: the news that Buffy is alive.
 Block sizes, in order (B = Buffy, A = Angel):
 **A 3 · B 3 · A 1 · B 19 · A 18**
 
-## The headline: broadcast order is *invalid* — but not for the reason you'd guess
+### The headline: broadcast order is *invalid* — but not for the reason you'd guess
 
 Broadcast order satisfies every cross-series precedence edge perfectly. What it breaks is
 **11 of the season's 14 welded seams** — consecutive same-show episodes with zero in-universe
@@ -44,9 +120,9 @@ twice more (3x17–3x19, across three April weeks while Buffy was dark); the run
 swings from −2 to +1 and back to −2 with a sign change — and none of it matters, because
 almost nothing constrains anything.
 
-## The order
+### The order
 
-### Angel S3, ep 1–3 (3 episodes)
+#### Angel S3, ep 1–3 (3 episodes)
 
 | # | Episode | Crossover notes |
 |---:|---|---|
@@ -54,7 +130,7 @@ almost nothing constrains anything.
 | 2 | Angel 3x02 — That Vision Thing | |
 | 3 | Angel 3x03 — That Old Gang of Mine | |
 
-### Buffy S6, ep 1–3 (3 episodes)
+#### Buffy S6, ep 1–3 (3 episodes)
 
 | # | Episode | Crossover notes |
 |---:|---|---|
@@ -62,13 +138,13 @@ almost nothing constrains anything.
 | 5 | Buffy 6x02 — Bargaining, Part Two | **links out →** Buffy claws out of her grave. This is the news that reaches LA. |
 | 6 | Buffy 6x03 — After Life | Same night as Part Two. Coins "thaumogenesis" — the term returns in *The Price*. "147 days yesterday. Uh… 148 today." |
 
-### Angel S3, ep 4 (1 episode)
+#### Angel S3, ep 4 (1 episode)
 
 | # | Episode | Crossover notes |
 |---:|---|---|
 | 7 | Angel 3x04 — Carpe Noctem | **→ links in / links out →** Final seconds of the episode: Cordelia — "Angel, Willow's on the phone. She's alive. Buffy's alive!" Willow is never heard; the episode ends on Angel's "Buffy?" |
 
-### Buffy S6, ep 4–22 (19 episodes)
+#### Buffy S6, ep 4–22 (19 episodes)
 
 | # | Episode | Crossover notes |
 |---:|---|---|
@@ -92,7 +168,7 @@ almost nothing constrains anything.
 | 25 | Buffy 6x21 — Two to Go | Same night; aired with *Grave* as a two-hour finale. |
 | 26 | Buffy 6x22 — Grave | Spike's trials are in Africa; Angel is never contacted. |
 
-### Angel S3, ep 5–22 (18 episodes)
+#### Angel S3, ep 5–22 (18 episodes)
 
 | # | Episode | Crossover notes |
 |---:|---|---|
@@ -115,7 +191,7 @@ almost nothing constrains anything.
 | 43 | Angel 3x21 — Benediction | Same night: "Hello, son." |
 | 44 | Angel 3x22 — Tomorrow | Same night; Holtz's body is still fresh. No Buffy reference anywhere in the finale. |
 
-## Why 4 and not fewer
+### Why 4 and not fewer
 
 **The hard floor is 3 switches** — start with Buffy instead: `B 6x01–03 · A 3x01–04 · B 6x04–22 · A 3x05–22`.
 Only three cross-show edges exist (resurrection → *Carpe Noctem* → *Flooded* → *Fredless*),
@@ -142,7 +218,7 @@ all four sides, with the two "I don't want to talk about it" teasers back-to-bac
 care more about that joke than about two extra sittings, take it — every other episode stays
 exactly where it is.
 
-## The costs the reader will feel
+### The costs the reader will feel
 
 **The mirrored teasers land 18 episodes apart.** *Life Serial* and *Fredless* are the two
 halves of one gag — both shows returning from the same off-screen meeting, both leads
@@ -155,7 +231,7 @@ this order pays (see above for the 6-switch buy-back).
 October 2001 the shows simply never speak again. A reader expecting S4/S1-style braiding
 should know the braid isn't there to find.
 
-## Known contradictions no order fixes
+### Known contradictions no order fixes
 
 - *All the Way* has Buffy say "I was only gone for three months"; *After Life* established
   147 days (~5 months). Internal to Buffy; pick your favorite.

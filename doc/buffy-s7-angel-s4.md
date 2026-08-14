@@ -1,5 +1,91 @@
 # Buffy S7 × Angel S4 — minimum-switch watch order
 
+## Spoiler free
+
+Block sizes, in order (B = Buffy, A = Angel):
+**B 6 · A 8 · B 11 · A 10 · B 1 · A 4 · B 4**
+
+### Buffy S7, ep 1–6 (6 episodes)
+
+| # | Episode |
+|---:|---|
+| 1 | Buffy 7x01 — Lessons |
+| 2 | Buffy 7x02 — Beneath You |
+| 3 | Buffy 7x03 — Same Time, Same Place |
+| 4 | Buffy 7x04 — Help |
+| 5 | Buffy 7x05 — Selfless |
+| 6 | Buffy 7x06 — Him |
+
+### Angel S4, ep 1–8 (8 episodes)
+
+| # | Episode |
+|---:|---|
+| 7 | Angel 4x01 — Deep Down |
+| 8 | Angel 4x02 — Ground State |
+| 9 | Angel 4x03 — The House Always Wins |
+| 10 | Angel 4x04 — Slouching Toward Bethlehem |
+| 11 | Angel 4x05 — Supersymmetry |
+| 12 | Angel 4x06 — Spin the Bottle |
+| 13 | Angel 4x07 — Apocalypse, Nowish |
+| 14 | Angel 4x08 — Habeas Corpses |
+
+### Buffy S7, ep 7–17 (11 episodes)
+
+| # | Episode |
+|---:|---|
+| 15 | Buffy 7x07 — Conversations with Dead People |
+| 16 | Buffy 7x08 — Sleeper |
+| 17 | Buffy 7x09 — Never Leave Me |
+| 18 | Buffy 7x10 — Bring on the Night |
+| 19 | Buffy 7x11 — Showtime |
+| 20 | Buffy 7x12 — Potential |
+| 21 | Buffy 7x13 — The Killer in Me |
+| 22 | Buffy 7x14 — First Date |
+| 23 | Buffy 7x15 — Get It Done |
+| 24 | Buffy 7x16 — Storyteller |
+| 25 | Buffy 7x17 — Lies My Parents Told Me |
+
+### Angel S4, ep 9–18 (10 episodes)
+
+| # | Episode |
+|---:|---|
+| 26 | Angel 4x09 — Long Day's Journey |
+| 27 | Angel 4x10 — Awakening |
+| 28 | Angel 4x11 — Soulless |
+| 29 | Angel 4x12 — Calvary |
+| 30 | Angel 4x13 — Salvage |
+| 31 | Angel 4x14 — Release |
+| 32 | Angel 4x15 — Orpheus |
+| 33 | Angel 4x16 — Players |
+| 34 | Angel 4x17 — Inside Out |
+| 35 | Angel 4x18 — Shiny Happy People |
+
+### Buffy S7, ep 18 (1 episode)
+
+| # | Episode |
+|---:|---|
+| 36 | Buffy 7x18 — Dirty Girls |
+
+### Angel S4, ep 19–22 (4 episodes)
+
+| # | Episode |
+|---:|---|
+| 37 | Angel 4x19 — The Magic Bullet |
+| 38 | Angel 4x20 — Sacrifice |
+| 39 | Angel 4x21 — Peace Out |
+| 40 | Angel 4x22 — Home |
+
+### Buffy S7, ep 19–22 (4 episodes)
+
+| # | Episode |
+|---:|---|
+| 41 | Buffy 7x19 — Empty Places |
+| 42 | Buffy 7x20 — Touched |
+| 43 | Buffy 7x21 — End of Days |
+| 44 | Buffy 7x22 — Chosen |
+
+## Rationale
+
 Provably the fewest possible show-changes that still satisfies every continuity dependency.
 Computed by exhaustive enumeration of all weld-respecting interleavings; the frontier is
 essentially rigid — at every switch budget one order dominates — and this is the one that
@@ -15,7 +101,7 @@ holds every crossover handoff at the floor the welded seams allow.
 Block sizes, in order (B = Buffy, A = Angel):
 **B 6 · A 8 · B 11 · A 10 · B 1 · A 4 · B 4**
 
-## The headline: broadcast order is *invalid* — and for the first time, on precedence
+### The headline: broadcast order is *invalid* — and for the first time, on precedence
 
 Every other Buffy/Angel pairing airs its dependencies in the right order and only mangles
 seams. This one broke outright: **Buffy 7x17 "Lies My Parents Told Me" — the episode where
@@ -41,9 +127,9 @@ in the process) while Buffy aired four episodes, pushing the drift to Buffy +4; 
 went dark again for three weeks (4x12 → 4x13) and finished thirteen days before Buffy, ending
 at −2. A six-episode swing with a sign change, and 30 switches for whoever follows it.
 
-## The order
+### The order
 
-### Buffy S7, ep 1–6 (6 episodes)
+#### Buffy S7, ep 1–6 (6 episodes)
 
 | # | Episode | Crossover notes |
 |---:|---|---|
@@ -54,7 +140,7 @@ at −2. A six-episode swing with a sign change, and 30 switches for whoever fol
 | 5 | Buffy 7x05 — Selfless | |
 | 6 | Buffy 7x06 — Him | |
 
-### Angel S4, ep 1–8 (8 episodes)
+#### Angel S4, ep 1–8 (8 episodes)
 
 | # | Episode | Crossover notes |
 |---:|---|---|
@@ -67,7 +153,7 @@ at −2. A six-episode swing with a sign change, and 30 switches for whoever fol
 | 13 | Angel 4x07 — Apocalypse, Nowish | Welded pair: the Beast rises, fire rains, and the next episode is the same night. |
 | 14 | Angel 4x08 — Habeas Corpses | "…meteor showers have ravaged the Southland tonight." |
 
-### Buffy S7, ep 7–17 (11 episodes)
+#### Buffy S7, ep 7–17 (11 episodes)
 
 | # | Episode | Crossover notes |
 |---:|---|---|
@@ -83,7 +169,7 @@ at −2. A six-episode swing with a sign change, and 30 switches for whoever fol
 | 24 | Buffy 7x16 — Storyteller | |
 | 25 | Buffy 7x17 — Lies My Parents Told Me | **links out →** "Willow, call for you from LA. Somebody named Fred." — "I'm gonna have to take off for a while. Maybe a day or two?" |
 
-### Angel S4, ep 9–18 (10 episodes)
+#### Angel S4, ep 9–18 (10 episodes)
 
 | # | Episode | Crossover notes |
 |---:|---|---|
@@ -98,13 +184,13 @@ at −2. A six-episode swing with a sign change, and 30 switches for whoever fol
 | 34 | Angel 4x17 — Inside Out | Welded: the Magic-8-Ball confrontation continues seconds later. |
 | 35 | Angel 4x18 — Shiny Happy People | Opens on the birth. Ends with Fred hunted and Jasmine on morning TV. |
 
-### Buffy S7, ep 18 (1 episode)
+#### Buffy S7, ep 18 (1 episode)
 
 | # | Episode | Crossover notes |
 |---:|---|---|
 | 36 | Buffy 7x18 — Dirty Girls | **→ links in.** Faith and Willow's car is right behind Caleb's truck: "Guess I'm back in Sunnydale." Faith names the mind-walk ("I had to do this magical mind-walk with him"), the breakout ("you waited until Angel needed your help to bust out"), and the knife ("Someone came at me with a nasty-looking knife. Didn't really know why until now."). |
 
-### Angel S4, ep 19–22 (4 episodes)
+#### Angel S4, ep 19–22 (4 episodes)
 
 | # | Episode | Crossover notes |
 |---:|---|---|
@@ -113,7 +199,7 @@ at −2. A six-episode swing with a sign change, and 30 switches for whoever fol
 | 39 | Angel 4x21 — Peace Out | Jasmine falls; Lilah is in the doorway as it ends. |
 | 40 | Angel 4x22 — Home | **→ links in / links out →** "There is no Council. Not anymore, no." Lilah's pitch: "Or up the coast. — Sunnydale. — That nifty bauble comes with the file. Apparently it's crucial for some kind of final battle." Angel takes the amulet and the file north. |
 
-### Buffy S7, ep 19–22 (4 episodes)
+#### Buffy S7, ep 19–22 (4 episodes)
 
 | # | Episode | Crossover notes |
 |---:|---|---|
@@ -122,7 +208,7 @@ at −2. A six-episode swing with a sign change, and 30 switches for whoever fol
 | 43 | Buffy 7x21 — End of Days | **→ links in.** Both cliffhangers resolve mid-moment, and the final scene is Angel stepping into the Caleb fight: "You look timely." |
 | 44 | Buffy 7x22 — Chosen | The teaser continues that fight. The amulet: "Someone ensouled, but stronger than human. A champion." The file: "Reliable source? — Not remotely. — Well, any port in an apocalypse." Angel leaves to build the second front. |
 
-## Why 6 and not fewer
+### Why 6 and not fewer
 
 **The hard floor is 2 switches, and it's absurd:** `Buffy 7x01–17 · Angel 4x01–22 ·
 Buffy 7x18–22` satisfies every hard edge — and plays the *entire Angel season*, October to
@@ -155,7 +241,7 @@ chain (4x15→16→17→18). **(5)** Buffy→Angel after 7x18: "Home" must prece
 and 7x18→7x19 is the last open Buffy gap before the welded finale run. **(6)** Angel→Buffy
 after 4x22: Angel takes the amulet north; you follow him.
 
-## The costs the reader will feel
+### The costs the reader will feel
 
 **Faith leaves LA and arrives three episodes later.** "Orpheus" ends twice at once: Faith and
 Willow drive off for Sunnydale, *and* pregnant Cordelia appears on the staircase — and
@@ -176,7 +262,7 @@ arc (4x09–4x13) right after "Lies My Parents Told Me", knowing Faith — in a 
 calls it national news ("Seen the news, sure. Never-ending night, rain of fire"), while
 nobody in Sunnydale, two hours away, ever mentions it. No order fixes a silence.
 
-## Known contradictions no order fixes
+### Known contradictions no order fixes
 
 - **The Orpheus fork.** Two zero-gap continuations of one episode (the drive north; the
   staircase scene). Any linear order breaks one. A writers' seam, not a sequencing error.
@@ -193,7 +279,7 @@ nobody in Sunnydale, two hours away, ever mentions it. No order fixes a silence.
   another ("End of Days"). The wiki logs it; enjoy it.
 - **The broadcast inversion itself** — the one contradiction any valid order *does* fix.
 
-## Notes on the knife
+### Notes on the knife
 
 The Watcher's Council guide justifies its "Salvage" placement by a Bringers' knife
 "established in Storyteller." Two corrections from the transcripts and the wiki: the knife
