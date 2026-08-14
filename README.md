@@ -2,6 +2,9 @@
 
 Viewing order for overlapping seasons between Buffy and Angel
 
+The guides are published at
+[whedonverse-viewing.readthedocs.io](https://whedonverse-viewing.readthedocs.io/en/latest/).
+
 ## Seasons
 
 - [Buffy S4 × Angel S1](doc/buffy-s4-angel-s1.md)
@@ -14,7 +17,9 @@ Viewing order for overlapping seasons between Buffy and Angel
 The guides live in `doc/` and build into a website with Sphinx
 (via [MyST](https://myst-parser.readthedocs.io/), so they stay plain
 Markdown). The site is configured for
-[Read the Docs](https://readthedocs.org/) through `.readthedocs.yaml`.
+[Read the Docs](https://readthedocs.org/) through `.readthedocs.yaml` and
+published at
+[whedonverse-viewing.readthedocs.io](https://whedonverse-viewing.readthedocs.io/en/latest/).
 
 ### Building locally
 
